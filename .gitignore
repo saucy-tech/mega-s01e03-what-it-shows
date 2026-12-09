@@ -2,3 +2,7 @@ node_modules/
 .svelte-kit/
 support-kb/build/
 support-kb/.svelte-kit/
+.DS_Store
+*.log
+.env*
+!.env.example
